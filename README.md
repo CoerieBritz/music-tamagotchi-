@@ -1,2 +1,4 @@
-# music-tamagotchi-
-A desktop widget that lives on your screen and feeds on the music you play. Watch it grow, evolve, and change with your sound.
+Music Tamagotchi is a living desktop companion that survives on music. It sits quietly on your screen as a glowing 3D organism that listens to whatever you're playing — Spotify, YouTube, games, anything — and reacts in real time, morphing and pulsing to the rhythm.
+The creature reads the mood of your music, not just the volume. Soft tracks make it breathe slow and calm. Feel-good music makes it radiant. EDM makes it pulse and spike to every beat. Metal makes it volatile and aggressive. Each genre shapes how it looks and moves.
+Feed it regularly and it grows through life stages — from hatchling to ascended. Neglect it and its health fades. Play different kinds of music to unlock new skins and forms. It remembers everything between sessions.
+Lightweight, always-on-top, and out of your way while you work or play.
